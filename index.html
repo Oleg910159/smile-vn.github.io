@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>СМАЙЛ — стоматологія у Вінниці</title>
+<meta name="description" content="Стоматологія СМАЙЛ у Вінниці. Сучасна стоматологічна допомога та запис на консультацію.">
+<style>
+:root{--ink:#17324d;--muted:#66788a;--accent:#27a9a1;--soft:#eef8f7;--white:#fff;--line:#dce8ec}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+.container{width:min(1120px,92%);margin:auto}.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.navin{height:72px;display:flex;align-items:center;justify-content:space-between}.logo{font-size:24px;font-weight:800;letter-spacing:.08em}.logo span{color:var(--accent)}
+nav a{color:var(--ink);text-decoration:none;margin-left:24px;font-size:14px}.btn{display:inline-block;background:var(--accent);color:#fff!important;text-decoration:none;padding:13px 20px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
+.hero{background:linear-gradient(135deg,#f1fbfa 0%,#fff 65%);padding:82px 0}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}.eyebrow{color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.02;margin:14px 0 22px}.lead{font-size:19px;color:var(--muted);max-width:620px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.ghost{border:1px solid var(--line);color:var(--ink);background:#fff}
+.hero-card{min-height:420px;border-radius:28px;background:linear-gradient(145deg,#d9f3f0,#f7fbfb);display:flex;align-items:center;justify-content:center;box-shadow:0 24px 70px rgba(23,50,77,.12);overflow:hidden}
+.tooth{font-size:150px;filter:drop-shadow(0 15px 20px rgba(23,50,77,.12))}
+section{padding:78px 0}.section-head{max-width:680px;margin-bottom:35px}.section-head h2{font-size:38px;margin:8px 0}.section-head p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{border:1px solid var(--line);border-radius:20px;padding:25px;background:#fff}.card h3{margin-top:0}.icon{font-size:28px}.price{font-size:28px;font-weight:800;margin:12px 0}.muted{color:var(--muted)}
+.about{background:var(--soft)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.checks{display:grid;gap:14px}.check{padding:16px 18px;background:#fff;border-radius:14px;border:1px solid var(--line)}
+.doctors{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.doctor{border-radius:20px;background:#f5f9fa;padding:25px}.avatar{height:180px;border-radius:16px;background:linear-gradient(135deg,#d7eeee,#fff);display:flex;align-items:center;justify-content:center;font-size:64px;margin-bottom:18px}
+.review{background:#fff;border:1px solid var(--line);border-radius:20px;padding:25px}.stars{letter-spacing:3px;color:#e5ad35}.review strong{display:block;margin-top:18px}
+.contact{background:#17324d;color:#fff}.contact .muted{color:#c9d8e2}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px}.contact-box{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);border-radius:20px;padding:25px}.contact a{color:#fff}
+footer{padding:25px 0;color:var(--muted);font-size:13px}
+.modal{display:none;position:fixed;inset:0;background:rgba(10,25,35,.55);z-index:20;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modalbox{background:#fff;border-radius:22px;padding:30px;width:min(480px,100%);position:relative}.close{position:absolute;right:18px;top:12px;border:0;background:none;font-size:28px;cursor:pointer}input,textarea{width:100%;padding:13px;border:1px solid var(--line);border-radius:10px;margin:7px 0 14px;font:inherit}label{font-size:14px;font-weight:700}
+@media(max-width:800px){nav a:not(.btn){display:none}.hero{padding:55px 0}.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-card{min-height:280px}.cards,.doctors{grid-template-columns:1fr}.section-head h2{font-size:32px}h1{font-size:46px}}
+</style>
+</head>
+<body>
+<header class="nav"><div class="container navin">
+  <div class="logo">СМАЙЛ<span>.</span></div>
+  <nav><a href="#services">Послуги</a><a href="#prices">Ціни</a><a href="#about">Про нас</a><a href="#contacts" class="btn">Записатися</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="container hero-grid">
+  <div>
+    <div class="eyebrow">Стоматологія • Вінниця</div>
+    <h1>Здорова усмішка починається тут.</h1>
+    <p class="lead">Сучасний підхід до стоматології, уважне ставлення та комфорт під час кожного візиту.</p>
+    <div class="actions"><a class="btn" href="#contacts">Записатися на консультацію</a><a class="btn ghost" href="#services">Наші послуги</a></div>
+    <p class="muted">📍 вул. Івана Миколайчука, 6А, Вінниця</p>
+  </div>
+  <div class="hero-card"><div class="tooth">🦷</div></div>
+</div></section>
+
+<section id="services"><div class="container">
+ <div class="section-head"><div class="eyebrow">Послуги</div><h2>Все необхідне для здоров'я зубів</h2><p>Блок можна адаптувати під реальний перелік послуг клініки.</p></div>
+ <div class="cards">
+  <div class="card"><div class="icon">🦷</div><h3>Лікування зубів</h3><p class="muted">Дбайливе лікування карієсу та інших стоматологічних проблем.</p></div>
+  <div class="card"><div class="icon">✨</div><h3>Професійна чистка</h3><p class="muted">Профілактика, гігієна та турбота про здоров'я ясен.</p></div>
+  <div class="card"><div class="icon">😁</div><h3>Естетична стоматологія</h3><p class="muted">Рішення для красивої та природної усмішки.</p></div>
+  <div class="card"><div class="icon">🩺</div><h3>Консультація</h3><p class="muted">Огляд, діагностика та індивідуальний план лікування.</p></div>
+  <div class="card"><div class="icon">🔧</div><h3>Протезування</h3><p class="muted">Відновлення функціональності та естетики зубного ряду.</p></div>
+  <div class="card"><div class="icon">💎</div><h3>Імплантація</h3><p class="muted">Сучасні рішення для відновлення втрачених зубів.</p></div>
+ </div>
+</div></section>
+
+<section id="about" class="about"><div class="container about-grid">
+ <div><div class="eyebrow">Чому СМАЙЛ</div><h2>Комфорт, увага та зрозуміле лікування</h2><p class="muted">Ми пояснюємо план лікування зрозумілою мовою та допомагаємо пройти кожен етап спокійно.</p></div>
+ <div class="checks"><div class="check">✓ Індивідуальний підхід</div><div class="check">✓ Сучасні методи лікування</div><div class="check">✓ Уважне ставлення до пацієнтів</div><div class="check">✓ Зручний запис на прийом</div></div>
+</div></section>
+
+<section id="prices"><div class="container">
+ <div class="section-head"><div class="eyebrow">Орієнтовно</div><h2>Ціни</h2><p>Це демонстраційний блок. Перед продажем сайту цифри потрібно замінити на актуальний прайс клініки.</p></div>
+ <div class="cards">
+  <div class="card"><h3>Консультація</h3><div class="price">від 500 грн</div><p class="muted">Первинний огляд та рекомендації.</p></div>
+  <div class="card"><h3>Професійна чистка</h3><div class="price">від 1 200 грн</div><p class="muted">Гігієнічна процедура.</p></div>
+  <div class="card"><h3>Лікування</h3><div class="price">від 1 000 грн</div><p class="muted">Вартість залежить від складності.</p></div>
+ </div>
+</div></section>
+
+<section><div class="container">
+ <div class="section-head"><div class="eyebrow">Команда</div><h2>Лікарі</h2><p>Демо-блок — реальні імена та фото додаються після погодження з клінікою.</p></div>
+ <div class="doctors">
+  <div class="doctor"><div class="avatar">👩‍⚕️</div><h3>Лікар-стоматолог</h3><p class="muted">Терапевтична стоматологія</p></div>
+  <div class="doctor"><div class="avatar">👨‍⚕️</div><h3>Лікар-стоматолог</h3><p class="muted">Ортопедія та відновлення</p></div>
+  <div class="doctor"><div class="avatar">👩‍⚕️</div><h3>Лікар-стоматолог</h3><p class="muted">Гігієна та профілактика</p></div>
+ </div>
+</div></section>
+
+<section><div class="container">
+ <div class="section-head"><div class="eyebrow">Відгуки</div><h2>Пацієнти про нас</h2></div>
+ <div class="cards">
+  <div class="review"><div class="stars">★★★★★</div><p>«Приємне ставлення та все зрозуміло пояснили. Записатися було дуже просто.»</p><strong>Пацієнт клініки</strong></div>
+  <div class="review"><div class="stars">★★★★★</div><p>«Комфортна атмосфера і уважний персонал. Залишились хороші враження.»</p><strong>Пацієнт клініки</strong></div>
+  <div class="review"><div class="stars">★★★★★</div><p>«Зручно, швидко та без зайвого стресу. Дякую команді.»</p><strong>Пацієнт клініки</strong></div>
+ </div>
+</div></section>
+
+<section id="contacts" class="contact"><div class="container contact-grid">
+ <div><div class="eyebrow">Запис на прийом</div><h2>Готові подбати про свою усмішку?</h2><p class="muted">Залиште заявку — адміністратор зв'яжеться з вами для уточнення зручного часу.</p><a class="btn" href="tel:+380000000000">Зателефонувати</a></div>
+ <div class="contact-box"><h3>СМАЙЛ</h3><p>📍 вул. Івана Миколайчука, 6А, Вінниця</p><p>📞 <a href="tel:+380000000000">+38 (000) 000-00-00</a></p><p>🕘 Графік роботи — уточнюється</p><button class="btn" onclick="openModal()">Залишити заявку</button></div>
+</div></section>
+</main>
+
+<footer><div class="container">© 2026 СМАЙЛ. Демонстраційний макет сайту. Контактні дані та фактичний контент потребують підтвердження власника.</div></footer>
+
+<div class="modal" id="modal"><div class="modalbox"><button class="close" onclick="closeModal()">×</button><h2>Запис на консультацію</h2><label>Ваше ім'я</label><input placeholder="Ім'я"><label>Телефон</label><input placeholder="+380..."><label>Коментар</label><textarea rows="3" placeholder="Наприклад: хочу консультацію"></textarea><button class="btn" onclick="alert('Демо-форма: у готовій версії заявку можна підключити до телефону, Telegram, Viber або CRM.');closeModal()">Надіслати</button></div></div>
+<script>
+function openModal(){document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+window.onclick=e=>{if(e.target.id==='modal')closeModal()}
+</script>
+</body></html>
